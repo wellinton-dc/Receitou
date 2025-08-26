@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Receitas Deliciosas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#receitas">Receitas</a></li>
+        <li><a href="#quem-somos">Quem Somos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section id="inicio" class="banner"></section>
+
+  <!--Carrossel-->
+
+  <section class="carrossel">
+    <button class="btn prev">&#10094;</button>
+    <h2 class="titulo-carrossel">Os Mais Famosos</h2>
+      <div class="slides">
+        <img src="images/feijoada.jpg" alt="Feijoada" class="slide ativo">
+        <img src="images/pastel.jpg" alt="Pastel" class="slide">
+        <img src="images/bolo.jpg" alt="Bolo" class="slide">
+      </div>
+    <button class="btn next">&#10095;</button>
+  </section>
+
+  <section class="secao-receitas">
+    <h2>Receitas para fazer</h2>
+    <p>Descubra delícias para o seu dia a dia</p>
+  </section>
+
+  <!-- RECEITAS -->
+   
+  <section id="receitas">
+    <div class="grade-receitas">
+
+      <!--Produtos-->
+      <div class="card-receita">
+        <img src="images/feijoada.jpg" alt="Receita de Feijoada">
+        <h3>Feijoada</h3>
+        <p>Com aquele sabor brasileiro.</p>
+        <button class="botao-receita" onclick="abrirReceita('feijoada')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/bolo.jpg" alt="Receita de Bolo de Cenoura">
+        <h3>Bolo de Cenoura</h3>
+        <p>Bolo acompanhado com aquela cobertura deliciosa.</p>
+        <button class="botao-receita" onclick="abrirReceita('bolo')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/pastel.jpg" alt="Receita de Pastel">
+        <h3>Pastel</h3>
+        <p>Deliciosa massa artesanal com recheio especial.</p>
+        <button class="botao-receita" onclick="abrirReceita('pastel')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/brigadeiro.jpg" alt="Receita de Brigadeiro">
+        <h3>Brigadeiro</h3>
+        <p>Deliciosa sobremesa caseira.</p>
+        <button class="botao-receita" onclick="abrirReceita('brigadeiro')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/pizza.jpg" alt="Receita de Pizza de Bacon">
+        <h3>Pizza de Bacon</h3>
+        <p>Deliciosa massa artesanal com um toque especial.</p>
+        <button class="botao-receita" onclick="abrirReceita('pizza')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/panquecas.jpg" alt="Receita de Panquecas">
+        <h3>Panquecas</h3>
+        <p>Deliciosa massa artesanal e recheio equilibrado.</p>
+        <button class="botao-receita" onclick="abrirReceita('panquecas')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/rocambole.jpg" alt="Receita de Rocambole">
+        <h3>Rocambole</h3>
+        <p>Deliciosa massa artesanal com a melhor sobremesa.</p>
+        <button class="botao-receita" onclick="abrirReceita('rocambole')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/paocaseiro.jpg" alt="Receita de Pão Caseiro">
+        <h3>Pão Caseiro</h3>
+        <p>Deliciosa massa artesanal feita em casa.</p>
+        <button class="botao-receita" onclick="abrirReceita('pao')">Ver Receita</button>
+      </div>
+
+      <div class="card-receita">
+        <img src="images/geleiafigo.jpg" alt="Receita de Geleia de Figo">
+        <h3>Geleia de Figo</h3>
+        <p>Deliciosa sobremesa para saborear com pão caseiro.</p>
+        <button class="botao-receita" onclick="abrirReceita('geleia')">Ver Receita</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="quem-somos">
+    <h2>Quem Somos</h2>
+    <p>Conheça nossa equipe!</p>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section id="quem-somos">
+    <div class="perfil-equipe">
+      <div class="card-perfil">
+        <img src="images/chef1.jpg" alt="Chef Ana">
+        <h3>Chef Fagner</h3>
+        <p>Especialista em cozinha brasileira.</p>
+      </div>
+      <div class="perfil-equipe">
+        <div class="card-perfil">
+          <img src="images/chef1.jpg" alt="Chef Ana">
+          <h3>Chef Ana</h3>
+          <p>Especialista em cozinha Italiana.</p>
+        </div>
+      </div>
+      <div class="perfil-equipe">
+        <div class="card-perfil">
+          <img src="images/chef1.jpg" alt="Chef Ana">
+          <h3>Chef Figueira</h3>
+          <p>Especialista em cozinha Gaúcha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <p id="mensagem-sucesso" style="display: none; color: green; font-weight: bold;"> Mensagem enviada com sucesso!</p>
+    <form id="form-contato">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- MODAL RECEITA -->
+  <div id="modal-receita" class="modal">
+    <div class="modal-conteudo">
+      <span onclick="fecharModal()" class="fechar">&times;</span>
+      <h3 id="titulo-receita">Título da Receita</h3>
+      <p id="conteudo-receita">Detalhes da receita...</p>
+    </div>
+  </div>
+
+  <button onclick="voltarAoTopo()" id="btnTopo" title="Voltar ao topo">Inicio</button>
+  
+  <!-- RODAPÉ -->
+  <footer>
+    <p>&copy; 2025 Receitas Deliciosas</p>
+  </footer>
+
+</body>
+</html>
